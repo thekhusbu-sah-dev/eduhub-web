@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="assets/css/styles.css">
+
+</head>
+<body>
+     <section class="faq-section">
+        <div class="faq-container">
+
+            <h2 class="faq-title">Frequently Asked <span>Questions</span>CCC</h2>
+
+            <div class="faq-item">
+                <button class="faq-question">
+             What is the CCC (Course on Computer Concepts)?
+
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The CCC course is a basic computer course that teaches essential computer skills, MS Office, internet usage, for
+                     beginners. It helps you build foundational computer knowledge for personal or professional use.
+                </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                 Can beginners with no computer knowledge join this course?
+
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                      Yes! This CCC course is designed for beginners. You will start from scratch and learn basic computer skills step by
+                      step, making it easy for anyone to follow.
+
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+          Is this CCC course in Ahmedabad affordable and high-quality?
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                Yes! This CCC course in Ahmedabad is affordable without compromising on quality. You will get practical training,
+                hands-on practice, and expert guidance while learning essential computer skills
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                     Is this affordable CCC course in Ahmedabad suitable for all age groups?
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                    Absolutely! This CCC course in Ahmedabad is beginner-friendly and affordable, suitable for students, working
+                    professionals, and senior citizens who want to learn basic computer skills.
+                    </p>
+                </div>
+            </div>
+
+           
+
+        </div>
+    </section>
+
+</body>
+<script>
+    const faqItems = document.querySelectorAll(".faq-item");
+
+faqItems.forEach(item => {
+    item.querySelector(".faq-question").addEventListener("click", () => {
+        item.classList.toggle("active");
+    });
+});
+
+
+
+//add pop-up
+let popupShown = false;
+
+window.addEventListener("scroll", function () {
+    if (!popupShown && window.scrollY > window.innerHeight * 0.50) {
+        document.getElementById("ad-popup").style.display = "block";
+        document.getElementById("ad-overlay").style.display = "block";
+
+        setTimeout(() => {
+            document.getElementById("ad-popup").style.transform = "translate(-50%, -50%) scale(1)";
+        }, 50);
+
+        popupShown = true;
+    }
+});
+
+/* Close Button */
+document.querySelector(".ad-close").addEventListener("click", function () {
+    closePopup();
+});
+
+document.getElementById("ad-overlay").addEventListener("click", function () {
+    closePopup();
+});
+
+function closePopup() {
+    let popup = document.getElementById("ad-popup");
+    popup.style.transform = "translate(-50%, -50%) scale(0.5)";
+    popup.style.opacity = "0";
+
+    setTimeout(() => {
+        popup.style.display = "none";
+        document.getElementById("ad-overlay").style.display = "none";
+    }, 300);
+}
+
+</script>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="assets/css/styles.css">
+
+</head>
+<body>
+     <section class="faq-section">
+        <div class="faq-container">
+
+            <h2 class="faq-title">Frequently Asked <span>Questions</span>PHP</h2>
+
+            <div class="faq-item">
+                <button class="faq-question">
+              What will I learn in this PHP/Python course?
+
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>In this PHP/Python course, you will learn PHP and Python programming, web development, backend development,
+database handling, and real-world projects. This hands-on approach helps you gain practical experience and build a
+strong programming portfolio.
+
+
+.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                  Are there flexible learning options available?
+
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                       Yes! This PHP/Python course offers online and offline classes, allowing you to learn at a schedule that suits you. You
+will work on practical projects to enhance your real-world programming skills.
+
+
+
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+             Is this PHP/Python course in Ahmedabad affordable and high-quality?
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+Yes! This PHP/Python course in Ahmedabad is affordable without compromising quality. You will get practical training,
+real projects, and expert mentorship while learning the latest programming skills to advance your career.
+
+
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                Do I get a certificate after completing this affordable PHP/Python course in Ahmedabad?
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                      Yes! After completing this PHP/Python course in Ahmedabad, you will receive a professional certificate that can help
+you start a career, apply for jobs, or work as a freelance programmer.
+animation.
+</p>
+                </div>
+            </div>
+
+           
+
+        </div>
+    </section>
+
+</body>
+<script>
+    const faqItems = document.querySelectorAll(".faq-item");
+
+faqItems.forEach(item => {
+    item.querySelector(".faq-question").addEventListener("click", () => {
+        item.classList.toggle("active");
+    });
+});
+
+
+
+//add pop-up
+let popupShown = false;
+
+window.addEventListener("scroll", function () {
+    if (!popupShown && window.scrollY > window.innerHeight * 0.50) {
+        document.getElementById("ad-popup").style.display = "block";
+        document.getElementById("ad-overlay").style.display = "block";
+
+        setTimeout(() => {
+            document.getElementById("ad-popup").style.transform = "translate(-50%, -50%) scale(1)";
+        }, 50);
+
+        popupShown = true;
+    }
+});
+
+/* Close Button */
+document.querySelector(".ad-close").addEventListener("click", function () {
+    closePopup();
+});
+
+document.getElementById("ad-overlay").addEventListener("click", function () {
+    closePopup();
+});
+
+function closePopup() {
+    let popup = document.getElementById("ad-popup");
+    popup.style.transform = "translate(-50%, -50%) scale(0.5)";
+    popup.style.opacity = "0";
+
+    setTimeout(() => {
+        popup.style.display = "none";
+        document.getElementById("ad-overlay").style.display = "none";
+    }, 300);
+}
+
+</script>
+</html>

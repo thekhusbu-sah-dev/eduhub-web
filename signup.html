@@ -1,0 +1,327 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NirmanSkills Academy</title>
+    <link rel="icon" href="assets/images/logo.png" type="image/png">
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/signup.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/
+    font-awesome/6.5.0/css/all.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+</head>
+
+<body>
+    <!-- **************************** HEADER ************************************* -->
+    <header class="header">
+        <div class="logo">
+            <img src="assets/images/logo.png" alt="Logo-image">
+        </div>
+
+
+        <!-- SEARCH BAR -->
+
+
+
+
+        <div class="navbar">
+            <ul id="primary-menu" class="nav-menu">
+                <li class="menu-item"><a href="index.html">Home</a></li>
+                <li class="menu-item"><a href="about.html">About Us</a></li>
+                <!-- COURSES DROPDOWN -->
+                <li class="menu-item dropdown">
+                    <a href="courses.html">Courses <i class="fa-solid fa-chevron-down"></i></a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Animation</a></li>
+                        <li><a href="#">Graphics</a></li>
+                        <li><a href="#">PHP</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+
+            <a href="signup.html" class="sign-up-btn">Sign Up</a>
+            <!-- <button class="get-touch-btn">Get In Touch</button> -->
+            <a href="index.html#consultancy-form" class="get-touch-btn" id="bg">
+                <p> Get in Touch</p>
+                <span class="bottom-line"></span>
+                <span class="left-line"></span>
+            </a>
+
+            <!-- SEARCH ICON ONLY FOR MOBILE -->
+            <button class="search-icon-mobile">
+                <i class="fa-solid fa-search"></i>
+            </button>
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <button class="search-btn"><i class="fa-solid fa-search"></i></button>
+            </div>
+            <!-- Theme Toggle Button -->
+            <button id="theme-toggle" class="theme-toggle">
+                <i id="theme-icon" class="fa-solid fa-sun"></i>
+            </button>
+
+            <button id="menu-toggler" class="hamburger">
+                <span class="hamburger-line hamburger-line-top"></span>
+                <span class="hamburger-line hamburger-line-middle"></span>
+                <span class="hamburger-line hamburger-line-bottom"></span>
+            </button>
+        </div>
+    </header>
+    <!-- **************************** HEADER ENDS ************************************* -->
+
+  <br>
+  <br>
+
+    <main>
+        <div class="signup-container">
+            <div class="left-side">
+                <div class="left-logo">
+                    <img src="assets/images/logo.png" alt="">
+                </div>
+                <h1>Design. Code. Rise.</h1>
+                <h4>Welcome to the Nirman Skills Academy</h4>
+                <p>Where creativity meets real-world skills — we help you master design, coding, and digital tools with
+                    expert-led, practical training.</p>
+
+
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check"></i>Learn directly from skilled industry professionals.</li>
+                    <li><i class="fa-solid fa-check"></i> Study anytime, anywhere with complete flexibility.</li>
+                    <li><i class="fa-solid fa-check"></i>Join an active, supportive learner community.</li>
+                    <li><i class="fa-solid fa-check"></i> Start from basics and grow to advanced levels smoothly.</li>
+                    <li><i class="fa-solid fa-check"></i> Kick-start your digital career with confidence.</li>
+                </ul>
+
+            </div>
+
+            <div class="right-side">
+                <div class="form-card-glass">
+                    <img src="assets/images/logo.png" class="form-logo">
+                    <h2>Sign Up</h2>
+
+                    <form>
+                        <div>
+                            <label class="signup-label">Name</label>
+                            <input type="text" placeholder="Enter your name">
+                        </div>
+
+                        <div>
+                            <label class="signup-label">Email</label>
+                            <input type="email" placeholder="Enter your email">
+                        </div>
+
+                        <div class="password-field">
+                            <label class="signup-label">Password</label>
+                            <input type="password" id="signup-password">
+                            <i class="fa-solid fa-eye eye-icon" data-toggle="password"
+                                data-target="signup-password"></i>
+                        </div>
+
+                        <!-- CAPTCHA IMAGE -->
+<div class="captcha-wrapper">
+    <div class="captcha-image-box">
+        <img src="assets/images/captcha .png" id="captchaImage" alt="Captcha" width="150" height="50">
+
+        <button type="button" class="captcha-refresh" id="refreshCaptcha">
+            <i class="fa-solid fa-rotate-right"></i>
+        </button>
+    </div>
+     <h3 class="captcha-h4">Enter Captcha Code:</h3>
+    <input type="text" placeholder="Enter Captcha">
+</div>
+ <button class="signup-btn">Sign Up</button>
+ </form>
+</div>
+</div>
+</div>
+</main>
+
+
+  <footer class="footer">
+
+        <div class="footer-top">
+
+            <!-- LEFT SIDE -->
+            <div class="footer-left">
+                <div class="links-col">
+                    <a href="index.html">Home</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="signup.html">Sign Up</a>
+                </div>
+
+                <!-- VERTICAL LINE -->
+                <span class="footer-vline"></span>
+
+                <div class="links-col">
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE SOCIAL ICONS -->
+            <div class="footer-right">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+
+        </div>
+
+        <!-- FULL WIDTH LINE -->
+        <div class="footer-line"></div>
+
+        <!-- BOTTOM TEXT -->
+        <div class="footer-bottom">
+            Nirman Skills Academy
+        </div>
+
+    </footer>
+    <!-- footer end -->
+
+
+
+
+
+
+
+    <Script src="assets/js/script.js"></Script>
+    <Script src="assets/js/signup.js"></Script>
+
+
+
+
+
+</body>
+<script>
+   
+  // Mobile Menu Toggle
+// document.addEventListener("DOMContentLoaded", function () {
+const menuToggler = document.getElementById("menu-toggler");
+const navMenu = document.getElementById("primary-menu");
+
+
+menuToggler.addEventListener("click", () => {
+    menuToggler.classList.toggle("active");
+    navMenu.classList.toggle("active");
+});
+
+// change
+const searchBo = document.querySelector('.search-box');
+const searchBtn = document.querySelector('.search-btn');
+
+searchBtn.addEventListener('click', () => {
+    searchBo.classList.toggle('active');
+    if(searchBo.classList.contains('active')) {
+        searchBo.querySelector('input').focus(); // input pe focus
+    }
+});
+
+// change end
+
+// Theme Toggle + Save State
+const toggleBtn = document.getElementById("theme-toggle");
+const themeIcon = document.getElementById("theme-icon");
+
+// STEP 1: Apply Saved Theme on Load
+if (localStorage.getItem("theme") === "dark") {
+    document.body.classList.add("dark-mode");
+    // themeIcon.classList.remove("fa-moon");
+    // themeIcon.classList.add("fa-sun");
+    document.body.style.background = "#111";
+    document.body.style.color = "#fff";
+}
+
+// STEP 2: Toggle Theme Button
+toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        // themeIcon.classList.remove("fa-moon");
+        // themeIcon.classList.add("fa-sun");
+        document.body.style.background = "#111";
+        document.body.style.color = "#fff";
+
+        localStorage.setItem("theme", "dark"); // SAVE
+    } else {
+        // themeIcon.classList.remove("fa-sun");
+        // themeIcon.classList.add("fa-moon");
+        document.body.style.background = "#fff";
+        document.body.style.color = "#000";
+
+        localStorage.setItem("theme", "light"); // SAVE
+    }
+});
+function moveButtonForMobile() {
+    const navMenu = document.getElementById("primary-menu");
+    const getBtn = document.querySelector(".get-touch-btn");
+    const signBtn = document.querySelector(".sign-up-btn");
+    const navbar = document.querySelector(".navbar");
+
+    // MOBILE VIEW — move buttons inside menu
+    if (window.innerWidth <= 850) {
+
+        if (!navMenu.contains(signBtn)) {
+            navMenu.appendChild(signBtn);
+        }
+        if (!navMenu.contains(getBtn)) {
+            navMenu.appendChild(getBtn);
+        }
+
+    } else {
+        // DESKTOP VIEW — move buttons back to navbar
+        if (!navbar.contains(signBtn)) {
+            navbar.insertBefore(signBtn, getBtn);
+        }
+        if (!navbar.contains(getBtn)) {
+            navbar.insertBefore(getBtn, document.getElementById("theme-toggle"));
+        }
+    }
+}
+
+// Run on load + resize
+window.addEventListener("load", moveButtonForMobile);
+window.addEventListener("resize", moveButtonForMobile);
+
+
+
+//*************************************************************************
+
+//Add Search Icon Toggle + Mobile Dropdown Click
+
+const searchIconMobile = document.querySelector(".search-icon-mobile");
+const searchBox = document.querySelector(".search-box");
+//  new change
+// searchIconMobile.addEventListener("click", () => {
+//     searchBox.classList.toggle("active");
+// });
+//  new change end
+
+
+// MOBILE DROPDOWN CLICK
+document.querySelectorAll(".dropdown > a").forEach(drop => {
+    drop.addEventListener("click", (e) => {
+        if (window.innerWidth <= 850) {
+            e.preventDefault();
+            drop.parentElement.classList.toggle("open");
+        }
+    });
+});
+
+// });
+
+</script>
+
+</html>

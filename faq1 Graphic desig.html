@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="assets/css/styles.css">
+
+</head>
+<body>
+     <section class="faq-section">
+        <div class="faq-container">
+
+            <h2 class="faq-title">Frequently Asked <span>Questions</span>Graphic design :-</h2>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                 How is this Graphic Design course in Ahmedabad affordable but still high in quality?
+
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>This Graphic Design course in Ahmedabad is affordable while maintaining quality. It offers practical
+training, industry-standard tools, and expert mentorship to help you become a professional graphic
+designer.
+.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is this Graphic Design course suitable for beginners?
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        Yes! This course is perfect for beginners, students, and professionals who want to learn graphic design,
+improve creative skills, or start a career in design.
+
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                Will I get a certificate after completing the Graphic Design course?
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                      Yes! You will receive a professional certificate after completing this course, which can help you start a
+career or freelance work in graphic design.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                   Can this course help me get a job or start freelancing?
+                    <span class="arrow">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Absolutely! This course focuses on real projects and portfolio building, helping you secure job
+opportunities or start freelancing as a graphic designer.​ </p>
+                </div>
+            </div>
+
+           
+
+        </div>
+    </section>
+
+</body>
+<script>
+    const faqItems = document.querySelectorAll(".faq-item");
+
+faqItems.forEach(item => {
+    item.querySelector(".faq-question").addEventListener("click", () => {
+        item.classList.toggle("active");
+    });
+});
+
+
+
+//add pop-up
+let popupShown = false;
+
+window.addEventListener("scroll", function () {
+    if (!popupShown && window.scrollY > window.innerHeight * 0.50) {
+        document.getElementById("ad-popup").style.display = "block";
+        document.getElementById("ad-overlay").style.display = "block";
+
+        setTimeout(() => {
+            document.getElementById("ad-popup").style.transform = "translate(-50%, -50%) scale(1)";
+        }, 50);
+
+        popupShown = true;
+    }
+});
+
+/* Close Button */
+document.querySelector(".ad-close").addEventListener("click", function () {
+    closePopup();
+});
+
+document.getElementById("ad-overlay").addEventListener("click", function () {
+    closePopup();
+});
+
+function closePopup() {
+    let popup = document.getElementById("ad-popup");
+    popup.style.transform = "translate(-50%, -50%) scale(0.5)";
+    popup.style.opacity = "0";
+
+    setTimeout(() => {
+        popup.style.display = "none";
+        document.getElementById("ad-overlay").style.display = "none";
+    }, 300);
+}
+
+</script>
+</html>
